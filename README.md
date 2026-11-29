@@ -24,7 +24,7 @@ This is a single HTML file that edits itself. The whole product is the file. The
 
 ## Features
 
-- **One file, zero dependencies.** ~53 KB of vanilla HTML/CSS/JS. No npm, no build, no server.
+- **One file, zero dependencies.** ~65 KB of vanilla HTML/CSS/JS. No npm, no build, no server.
 - **9 block types.** Hero, heading, text, two-column, image+text,Image-BIG, list, quote, code.
 - **In-page editing.** Click any text. Hover any block to move, duplicate, or delete it.
 - **Two views.** Document mode (scroll) or Slides mode (full-screen, arrow-key nav).
