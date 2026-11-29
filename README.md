@@ -64,9 +64,9 @@ The saved file is a fully working editor — open it again to keep editing. Tool
 
 ## Screenshots
 
-| Light | Dark | Sepia |
-|-------|------|-------|
-| ![Light](screenshots/hero-light.jpg) | ![Dark](screenshots/hero-dark.png) | ![Sepia](screenshots/hero-sepia.png) |
+| Light | Dark | Sepia | WeeNet|
+|-------|------|-------|-------|
+| ![Light](screenshots/hero-light.jpg) | ![Dark](screenshots/hero-dark.png) | ![Sepia](screenshots/hero-sepia.png) |![Sepia](screenshots/weenet-theme.jpg) |
 
 | Slides mode | Insert block picker | Hover controls |
 |-------------|---------------------|----------------|
