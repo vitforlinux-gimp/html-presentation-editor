@@ -130,7 +130,7 @@ Issues and PRs welcome. Keep it simple — the constraint is "one file, no depen
 - Better Css for Custom Background (need other revisions)
 - added color and background text controls
 - little change in CSS
-- added weenet theme similar to Light but with SIL OFL LucTmar font and blue titles
+- added weenet theme similar to Light but with SIL OFL Lucymar font and blue titles
 
 
 
