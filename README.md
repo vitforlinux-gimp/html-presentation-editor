@@ -28,7 +28,7 @@ This is a single HTML file that edits itself. The whole product is the file. The
 - **9 block types.** Hero, heading, text, two-column, image+text,Image-BIG, list, quote, code.
 - **In-page editing.** Click any text. Hover any block to move, duplicate, or delete it.
 - **Two views.** Document mode (scroll) or Slides mode (full-screen, arrow-key nav).
-- **3 themes × 4 accent palettes.** Light, dark, sepia × default-blue, mono, warm, green.
+- **4 themes × 4 accent palettes.** Light, dark, sepia × default-blue, mono, warm, green.
 - **Image swap.** Click any image, pick a local file — embedded as base64. File stays self-contained.
 - **PDF export.** `Cmd+P` opens the native print dialog with proper page breaks.
 - **Auto-save** to `localStorage` as a safety net. "Restore unsaved" banner if the browser crashed.
