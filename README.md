@@ -8,7 +8,7 @@ A self-contained HTML presentation editor. **One file. No build. No server.** Op
 
 ![Editor in weenet theme](screenshots/weenet-theme.jpg)
 
-**[Try it live →](https://vitforlinux-gimp.github.io/editor.html)** · **[Download v1.2.4](https://github.com/vitforlinux-gimp/html-presentation-editor/releases/latest)**
+**[Try it live →](https://vitforlinux-gimp.github.io/editor.html)** · **[Download v1.2.5](https://github.com/vitforlinux-gimp/html-presentation-editor/releases/latest)**
 
 
 ## Why
@@ -113,7 +113,7 @@ Issues and PRs welcome. Keep it simple — the constraint is "one file, no depen
 - Align center
 - Align right
 - Three svg buttons 
-- Remove formatting
+- Remove formatting button
 - Fixed other new JavaScript AI errors THANKS! [HTML Validator](https://addons.mozilla.org/en-US/firefox/addon/html-validator)
 - Translate in english italian alerts and labels (AI errors!)
 - Added sidebar for formatting text tools (Better for Phones?)
@@ -131,6 +131,8 @@ Issues and PRs welcome. Keep it simple — the constraint is "one file, no depen
 - added color and background text controls
 - little change in CSS
 - added weenet theme similar to Light but with SIL OFL Lucymar font and blue titles
+- added search filtering slides/pages
+- better css background color choiche button visible only in edit mode
 
 
 
@@ -148,7 +150,7 @@ Issues and PRs welcome. Keep it simple — the constraint is "one file, no depen
 - New slides compatibility with BG images & colors
 - Disable editing/slides only javascript variable
 - Side navigation bar
-- Search in slides
+~~- Search in slides~~
 - Opacity in themes
 
 ## Credits
