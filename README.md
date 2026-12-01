@@ -146,11 +146,11 @@ Issues and PRs welcome. Keep it simple — the constraint is "one file, no depen
 - ~~Background image for all slides~~
 - ~~Background image for single slide~~
 - ~~Remove color & image~~
-~~- Better PDf~~
+- ~~Better PDf~~
 - New slides compatibility with BG images & colors
 - Disable editing/slides only javascript variable
 - Side navigation bar
-~~- Search in slides~~
+- ~~Search in slides~~
 - Opacity in themes
 
 ## Credits
